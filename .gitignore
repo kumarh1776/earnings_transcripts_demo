@@ -1,0 +1,25 @@
+# Environment variables
+.env
+
+# Data directories
+transcript_insights/data/
+Research Transcripts/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
